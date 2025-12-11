@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Cotizador La Tarjeteria",
+  "description": "Generador de cotizaciones PDF para La Tarjeteria Campeche con carga de imágenes y cálculo automático.",
+  "requestFramePermissions": []
+}
